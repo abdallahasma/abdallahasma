@@ -10,7 +10,7 @@ I run Kubernetes platforms in production and build security into every step of d
 ## At a glance
 
 - ☸️ Installed and secured **16 self-hosted Kubernetes clusters** with kubeadm
-- 🔄 Added automated security checks to **more than 24 CI/CD pipelines**
+- 🔄 Added automated security checks to **more than 100 CI/CD pipelines**
 - 🤖 Helped secure a platform of **18 AI microservices**
 - 🎓 Supervised **more than 18 student projects**
 
