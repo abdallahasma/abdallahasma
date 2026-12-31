@@ -60,4 +60,4 @@ I run Kubernetes platforms in production and build security into every step of d
 
 - **Master's degree**, Cloud Computing and Distributed Application Development, ISET Sousse (2024)
 - **Bachelor's degree**, Information Technology, ISET Sousse (2022)
-- Arabic (native) · French (B2) · English
+- Arabic (native) · French (B2) · English (B2)
